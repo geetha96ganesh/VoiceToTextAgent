@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+uploads/*
+outputs/*
+logs/*
+.pytest_cache/
+.DS_Store
+# Local Tamil audio datasets
+TamilDataset/
